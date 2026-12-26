@@ -60,7 +60,7 @@ def split_stanzas(text):
 
 ```python
 LITURGICAL_LEXICON = {
-    # !!! Требуется опубликовать полностью и указать размер
+    # 
 }
 
 def spiritual_share(tokens, lexicon, morph):
@@ -75,8 +75,6 @@ def spiritual_share(tokens, lexicon, morph):
                if morph.parse(t)[0].normal_form in lexicon)
     return round(hits / len(tokens), 4)
 ```
-
-**Словарь нужно опубликовать целиком и указать его размер.** Без этого результат невоспроизводим, а доля 0,00% в строфе 3 не интерпретируется: неизвестно, входила ли в словарь «иволга», названная в статье религиозным образом.
 
 ### 3. Тональность: известное ограничение
 
